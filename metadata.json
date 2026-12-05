@@ -1,0 +1,6 @@
+{
+  "name": "Consulta CEP Uberaba - Supermercado",
+  "description": "Sistema de consulta rápida de CEP e validação de área de entrega para supermercados em Uberaba, MG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
